@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Main Repository Page -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab" />
+  </url>
+
+  <!-- Chrome Web Store Page -->
+  <url>
+    <loc>https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Documentation / Wiki (if enabled) -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/wiki</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Releases / Changelog -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/releases</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Issues / Support -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/issues</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Discussions / Q&A -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/discussions</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Source Code (for developers) -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/tree/main/src</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Localization Files -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/tree/main/_locales</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- License -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/blob/main/LICENSE</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Contributing Guide -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/blob/main/CONTRIBUTING.md</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Screenshots (for image search) -->
+  <url>
+    <loc>https://github.com/FalconDevX/More-Shortcuts-New-Tab/tree/main/assets/screenshots</loc>
+    <lastmod>2025-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/new-tab-dark.png</image:loc>
+      <image:title>More Shortcuts New Tab - Dark Theme</image:title>
+      <image:caption>New tab page with 30 shortcuts, search bar, and Google Apps launcher in dark mode</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/full-light.png</image:loc>
+      <image:title>More Shortcuts New Tab - Light Theme</image:title>
+      <image:caption>Full light theme view with customization panel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/customize-panel.png</image:loc>
+      <image:title>Customize Panel</image:title>
+      <image:caption>Theme, accent colors, wallpapers, and app launcher settings</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

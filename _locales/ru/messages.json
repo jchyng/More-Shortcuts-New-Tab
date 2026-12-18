@@ -2,8 +2,11 @@
   "appName": {
     "message": "More Shortcuts New Tab"
   },
+  "appShortName": {
+    "message": "More Shortcuts"
+  },
   "appDesc": {
-    "message": "Преодолейте ограничение Chrome в 10 ярлыков. Добавьте до 30 ярлыков на настраиваемую страницу новой вкладки."
+    "message": "Преодолейте ограничение Chrome в 10 ярлыков. Добавьте до 30 ярлыков на настраиваемую страницу новой вкладки. Перетаскивание для сортировки, поиск Google с ИИ-режимом, поиск по картинке Google Lens, тёмная/светлая тема, обои, лаунчер сервисов Google и Microsoft, импорт ярлыков из Chrome."
   },
   "searchPlaceholder": {
     "message": "Поиск в Google или ввод URL"

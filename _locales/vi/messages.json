@@ -2,8 +2,11 @@
   "appName": {
     "message": "More Shortcuts New Tab"
   },
+  "appShortName": {
+    "message": "More Shortcuts"
+  },
   "appDesc": {
-    "message": "Vượt qua giới hạn 10 lối tắt của Chrome. Thêm tối đa 30 lối tắt vào trang tab mới tùy chỉnh đẹp mắt."
+    "message": "Vượt qua giới hạn 10 lối tắt của Chrome. Thêm tối đa 30 lối tắt vào trang tab mới tùy chỉnh đẹp mắt. Bao gồm kéo thả sắp xếp, tìm kiếm Google với chế độ AI, tìm kiếm hình ảnh Google Lens, giao diện sáng/tối, hình nền, trình khởi động ứng dụng Google & Microsoft, và nhập lối tắt từ Chrome."
   },
   "searchPlaceholder": {
     "message": "Tìm kiếm trên Google hoặc nhập URL"

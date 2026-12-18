@@ -1,0 +1,113 @@
+{
+  "name": "More Shortcuts New Tab",
+  "short_name": "More Shortcuts",
+  "description": "Break Chrome's 10-shortcut limit. Add up to 30 shortcuts with drag & drop, Google AI search, Google Lens, themes, wallpapers, and app launchers. Privacy-first Chrome extension.",
+  "start_url": "https://github.com/FalconDevX/More-Shortcuts-New-Tab",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait-primary",
+  "scope": "https://github.com/FalconDevX/More-Shortcuts-New-Tab/",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/icons/icon16.png",
+      "sizes": "16x16",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon128-color.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon128-white.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities", "accessibility"],
+  "shortcuts": [
+    {
+      "name": "Install from Chrome Web Store",
+      "short_name": "Install",
+      "description": "Install More Shortcuts New Tab from Chrome Web Store",
+      "url": "https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf",
+      "icons": [{ "src": "assets/icons/icon128.png", "sizes": "128x128" }]
+    },
+    {
+      "name": "View on GitHub",
+      "short_name": "GitHub",
+      "description": "View source code and documentation on GitHub",
+      "url": "https://github.com/FalconDevX/More-Shortcuts-New-Tab",
+      "icons": [{ "src": "assets/icons/icon128.png", "sizes": "128x128" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshots/new-tab-dark.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "New tab page in dark theme with shortcuts and search"
+    },
+    {
+      "src": "assets/screenshots/full-dark.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Full dark theme view"
+    },
+    {
+      "src": "assets/screenshots/customize-panel.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Customize panel with themes, wallpapers, and apps"
+    },
+    {
+      "src": "assets/screenshots/google-apps-panel.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Google Apps launcher configuration"
+    },
+    {
+      "src": "assets/screenshots/import-from-chrome.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Import shortcuts from Chrome's native new tab"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "chrome_web_store",
+      "url": "https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf",
+      "id": "kogaidjbbpniklkafmfbgmihfdmkjkaf"
+    }
+  ]
+}

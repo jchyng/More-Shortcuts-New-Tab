@@ -2,8 +2,11 @@
   "appName": {
     "message": "More Shortcuts New Tab"
   },
+  "appShortName": {
+    "message": "More Shortcuts"
+  },
   "appDesc": {
-    "message": "突破 Chrome 10 个快捷方式限制。在简洁、可自定义的新标签页中添加多达 30 个快捷方式。"
+    "message": "突破 Chrome 10 个快捷方式限制。在简洁、可自定义的新标签页中添加多达 30 个快捷方式。支持拖拽排序、Google 搜索与 AI 模式、Google 智能镜头图片搜索、深色/浅色主题、壁纸、Google 应用与 Microsoft 应用启动器、Chrome 快捷方式导入。"
   },
   "searchPlaceholder": {
     "message": "在 Google 上搜索或输入网址"

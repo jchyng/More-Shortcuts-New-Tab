@@ -2,8 +2,11 @@
   "appName": {
     "message": "More Shortcuts New Tab"
   },
+  "appShortName": {
+    "message": "More Shortcuts"
+  },
   "appDesc": {
-    "message": "Break Chrome's 10-shortcut limit. Add up to 30 shortcuts to your new tab page with a clean, customizable, and searchable dashboard."
+    "message": "Break Chrome's 10-shortcut limit. Add up to 30 shortcuts to your new tab page with a clean, customizable, and searchable dashboard. Features drag & drop reordering, Google search with AI Mode, Google Lens image search, dark/light themes, wallpapers, Google Apps & Microsoft Apps launchers, and Chrome shortcut import."
   },
   "searchPlaceholder": {
     "message": "Search Google or type a URL"

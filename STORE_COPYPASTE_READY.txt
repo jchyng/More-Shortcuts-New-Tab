@@ -1,0 +1,218 @@
+================================================================================
+📋 CHROME 웹스토어 등록정보 - 복사-붙여넣기용 전체 텍스트
+================================================================================
+이 파일을 열어서 각 섹션별로 복사(Ctrl+C) → 크롬 웹스토어 대시보드에 붙여넣기(Ctrl+V)만 하세요.
+================================================================================
+
+
+================================================================================
+1️⃣ 기본 정보: 이름 / 간단한 설명
+================================================================================
+
+[이름]
+More Shortcuts New Tab
+
+[간단한 설명] (132자 제한 - 현재 128자)
+Chrome의 10개 바로가기 제한 극복. 30개 바로가기, 드래그앤드롭, Google AI 검색, Google 렌즈, 테마, 배경화면, 앱 런처. 프라이버시 최우선.
+
+
+================================================================================
+2️⃣ 상세 설명 (전체 교체용)
+================================================================================
+[아래 전체를 복사해서 기존 설명 지우고 붙여넣기 하세요]
+
+Break Chrome's 10-shortcut limit with More Shortcuts New Tab — a beautiful, customizable new tab page that puts you in control.
+
+✨ KEY FEATURES
+• 30 SHORTCUTS — Triple Chrome's default limit with multi-page pagination
+• DRAG & DROP — Smooth FLIP animations for reordering across pages
+• GOOGLE SEARCH + AI — Live suggestions, Google Lens image search, AI Mode for Google AI Overview
+• FULL CUSTOMIZATION — Dark/Light/System themes, 14 accent colors, custom wallpapers with darkness control
+• GOOGLE APPS LAUNCHER — 11 apps (Gmail, Drive, Meet, Calendar, Photos, Maps, Docs, Slides, Sheets, Keep, Gemini)
+• MICROSOFT APPS LAUNCHER — 8 apps (Outlook, OneDrive, Teams, Word, Excel, PowerPoint, OneNote, Copilot)
+• CHROME IMPORT — One-click import from Chrome's native New Tab page with visual preview
+• EXPORT/BACKUP — Save shortcuts to JSON, restore on any device
+• PRIVACY FIRST — All data stored locally via Chrome Storage API, no external servers
+• 12 LANGUAGES — Auto-detects from Chrome: EN, KO, JA, ZH, ES, DE, FR, PT, VI, ID, UK, HI, RU
+• KEYBOARD NAVIGATION — Arrow keys for pages, '/' for search focus
+• MANIFEST V3 — Modern, secure, no external dependencies
+
+🔍 PERFECT FOR
+• Power users who visit 10+ sites daily
+• Developers & researchers needing quick access to tools
+• Teams using Google Workspace or Microsoft 365
+• Anyone wanting a personalized, productive start page
+• Privacy-conscious users (zero tracking, zero external calls)
+
+🌐 SUPPORTED BROWSERS
+Chrome, Edge, Brave, Vivaldi, Opera, Chrome OS — any Chromium-based browser (v88+)
+
+📥 INSTALL NOW → Click "Add to Chrome" and open a new tab to get started!
+
+
+================================================================================
+3️⃣ 카테고리 & 태그
+================================================================================
+
+[기본 카테고리]
+생산성 (Productivity)
+
+[추가 카테고리 - 둘 다 체크]
+☑ 접근성 (Accessibility)
+☑ 유틸리티 (Utilities)
+
+[태그 - 한 줄로 복사해서 붙여넣기]
+new tab, shortcuts, productivity, Chrome extension, Google search, AI search, Google Lens, dark mode, customization, privacy, Manifest V3, bookmarks, dashboard, start page, homepage, Google Workspace, Microsoft 365, drag and drop
+
+
+================================================================================
+4️⃣ 스크린샷 5개 + 대체 텍스트 (Alt Text)
+================================================================================
+순서대로 업로드하고, 각 이미지별 '대체 텍스트' 입력란에 아래 내용 붙여넣기:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 1. new-tab-dark.png                                                         │
+│    대체 텍스트: 메인 새 탭 페이지 - 다크 테마, 30개 바로가기, 검색창, Google Apps 런처 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 2. full-dark.png                                                            │
+│    대체 텍스트: 전체 페이지 뷰 - 페이지네이션, 시계, 검색창 다크 모드         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 3. customize-panel.png                                                      │
+│    대체 텍스트: 맞춤설정 패널 - 테마, 강조색, 배경화면, 앱 런처 설정          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 4. google-apps-panel.png                                                    │
+│    대체 텍스트: Google Apps 런처 설정 - 11개 앱, 토글 스위치, 드래그 핸들    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 5. import-from-chrome.png                                                   │
+│    대체 텍스트: Chrome에서 가져오기 모달 - 발견된 바로가기 미리보기, 체크박스 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+📁 파일 위치: 프로젝트 폴더/assets/screenshots/ 안에 5개 모두 있음
+
+
+================================================================================
+5️⃣ 프로모 이미지 (강력 추천 - 직접 제작 필요)
+================================================================================
+
+[마키 (Marquee) - 1400×560] ★★★ 가장 중요 ★★★
+→ Canva/Figma/Photoshop으로 5분 제작
+   배경: #1a1a2e → #16213e 그라데이션
+   내용: 아이콘 + "More Shortcuts New Tab" / "Chrome의 10개 바로가기 제한 돌파" / 기능 아이콘들 / "무료로 추가하기"
+
+[큰 타일 (Large tile) - 920×680]
+→ 스크린샷 2-3개 콜라주 + 기능 하이라이트 텍스트
+
+[작은 타일 (Small tile) - 440×280]
+→ assets/icons/icon128-color.png 중앙 배치 + 브랜드 컬러 배경 + "More Shortcuts" 텍스트
+
+📁 아이콘 소스: assets/icons/icon128-color.png, icon128-white.png, icon128.png
+
+
+================================================================================
+6️⃣ 언어별 상세 설명 (12개 언어)
+================================================================================
+각 언어 탭 클릭 → '상세 설명' 란에 아래 해당 내용 붙여넣기:
+
+──────────────────────────────────────────────────────────────────────────────
+[한국어 - ko]
+──────────────────────────────────────────────────────────────────────────────
+Chrome의 10개 바로가기 제한을 극복하세요. 깔끔하고 맞춤 설정 가능한 새 탭 대시보드에서 최대 30개의 바로가기를 추가하고 검색하세요. 드래그 앤 드롭 재정렬, Google 검색 및 AI 모드, Google 렌즈 이미지 검색, 다크/라이트 테마, 배경화면, Google 앱 및 Microsoft 앱 런처, Chrome 바로가기 가져오기 기능을 제공합니다.
+
+──────────────────────────────────────────────────────────────────────────────
+[일본語 - ja]
+──────────────────────────────────────────────────────────────────────────────
+Chromeの10個ショートカット制限を解除。最大30個のショートカットを追加できるシンプルでカスタマイズ可能な新しいタブ。ドラッグ＆ドロップ並び替え、Google検索・AIモード、Googleレンズ画像検索、ダーク/ライトテーマ、壁紙、Googleアプリ&Microsoftアプリランチャー、Chromeショートカットインポート機能付き。
+
+──────────────────────────────────────────────────────────────────────────────
+[中文(简体) - zh_CN]
+──────────────────────────────────────────────────────────────────────────────
+突破 Chrome 10 个快捷方式限制。在简洁、可自定义的新标签页中添加多达 30 个快捷方式。支持拖拽排序、Google 搜索与 AI 模式、Google 智能镜头图片搜索、深色/浅色主题、壁纸、Google 应用与 Microsoft 应用启动器、Chrome 快捷方式导入。
+
+──────────────────────────────────────────────────────────────────────────────
+[Español - es]
+──────────────────────────────────────────────────────────────────────────────
+Supera el límite de 10 accesos directos de Chrome. Agrega hasta 30 accesos directos en una nueva pestaña personalizable. Incluye arrastrar y soltar para reordenar, búsqueda de Google con modo IA, búsqueda de imágenes con Google Lens, temas claro/oscuro, fondos de pantalla, lanzador de apps de Google y Microsoft, e importación de accesos de Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[Deutsch - de]
+──────────────────────────────────────────────────────────────────────────────
+Überwinden Sie das Limit von 10 Verknüpfungen in Chrome. Fügen Sie bis zu 30 Verknüpfungen auf einer anpassbaren Neuer-Tab-Seite hinzu. Mit Drag & Drop, Google-Suche mit KI-Modus, Google Lens Bildsuche, Hell/Dunkel-Themes, Hintergründen, Google & Microsoft Apps Launcher und Chrome-Verknüpfungsimport.
+
+──────────────────────────────────────────────────────────────────────────────
+[Français - fr]
+──────────────────────────────────────────────────────────────────────────────
+Dépassez la limite de 10 raccourcis de Chrome. Ajoutez jusqu'à 30 raccourcis sur votre nouvel onglet personnalisé. Inclut glisser-déposer, recherche Google avec mode IA, recherche d'images Google Lens, thèmes clair/sombre, fonds d'écran, lanceur d'apps Google et Microsoft, et importation des raccourcis Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[Português (Brasil) - pt_BR]
+──────────────────────────────────────────────────────────────────────────────
+Supere o limite de 10 atalhos do Chrome. Adicione até 30 atalhos em uma nova guia personalizável e organizada. Inclui arrastar e soltar, pesquisa do Google com modo IA, busca de imagens com Google Lens, temas claro/escuro, papéis de parede, lançador de apps do Google e Microsoft, e importação de atalhos do Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[Tiếng Việt - vi]
+──────────────────────────────────────────────────────────────────────────────
+Vượt qua giới hạn 10 lối tắt của Chrome. Thêm tối đa 30 lối tắt vào trang tab mới tùy chỉnh đẹp mắt. Bao gồm kéo thả sắp xếp, tìm kiếm Google với chế độ AI, tìm kiếm hình ảnh Google Lens, giao diện sáng/tối, hình nền, trình khởi động ứng dụng Google & Microsoft, và nhập lối tắt từ Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[Bahasa Indonesia - id]
+──────────────────────────────────────────────────────────────────────────────
+Lewati batas 10 pintasan Chrome. Tambahkan hingga 30 pintasan ke tab baru yang bersih dan dapat disesuaikan. Termasuk seret & lepas untuk mengurutkan, penelusuran Google dengan mode AI, penelusuran gambar Google Lens, tema terang/gelap, wallpaper, peluncur aplikasi Google & Microsoft, dan impor pintasan Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[Українська - uk]
+──────────────────────────────────────────────────────────────────────────────
+Подолайте обмеження Chrome у 10 ярликів. Додайте до 30 ярликів на настроювану сторінку нової вкладки зі зручним пошуком. Перетягування для сортування, пошук Google з режимом ШІ, пошук зображень Google Lens, світла/темна тема, шпалери, лаунчер Google та Microsoft Apps, імпорт ярликів з Chrome.
+
+──────────────────────────────────────────────────────────────────────────────
+[हिन्दी - hi]
+──────────────────────────────────────────────────────────────────────────────
+Chrome की 10-शॉर्टकट सीमा से आगे बढ़ें। एक साफ़, अनुकूलन योग्य और खोजने योग्य डैशबोर्ड के साथ अपने नए टैब पेज में 30 तक शॉर्टकट जोड़ें। ड्रैग और ड्रॉप, Google खोज के साथ AI मोड, Google Lens इमेज खोज, डार्क/लाइट थीम, वॉलपेपर, Google और Microsoft ऐप्स लॉन्चर, और Chrome शॉर्टकट आयात शामिल हैं।
+
+──────────────────────────────────────────────────────────────────────────────
+[Русский - ru]
+──────────────────────────────────────────────────────────────────────────────
+Преодолейте ограничение Chrome в 10 ярлыков. Добавьте до 30 ярлыков на настраиваемую страницу новой вкладки. Перетаскивание для сортировки, поиск Google с ИИ-режимом, поиск по картинке Google Lens, тёмная/светлая тема, обои, лаунчер сервисов Google и Microsoft, импорт ярлыков из Chrome.
+
+
+================================================================================
+7️⃣ 개인정보 보호 & 권한 (확인만 하면 됨)
+================================================================================
+
+[개인정보 보호 탭에서 확인할 것]
+☑ 단일 목적: "새 탭 페이지 대체 및 바로가기 관리"
+☑ 데이터 수집: "사용자 데이터 수집 안 함" (No user data collected)
+☑ 권한 사유 - 각 권한마다 설명이 이미 기재되어 있음:
+   • storage / unlimitedStorage: 설정 및 바로가기 동기화 저장
+   • favicon: 사이트 파비콘 표시
+   • search: Google 검색 기능
+   • host_permissions (<all_urls>): 바로가기 추가 시 제목/파비콘 가져오기용
+
+
+================================================================================
+8️⃣ 최종 체크리스트 (게시 전 확인)
+================================================================================
+
+□ 이름: "More Shortcuts New Tab"
+□ 간단한 설명: 132자 이내, 핵심 키워드 포함됨
+□ 상세 설명: 전체 교체됨 (이모지, 불릿, 섹션 유지)
+□ 기본 카테고리: 생산성
+□ 추가 카테고리: 접근성, 유틸리티 체크됨
+□ 태그: 17개 모두 입력됨
+□ 스크린샷 5개: 모두 업로드 + 대체 텍스트 입력됨
+□ 프로모 이미지: 마키(1400×560) 필수 업로드됨
+□ 언어별 설명: 12개 모두 입력됨
+□ 개인정보 보호: 단일 목적 + 데이터 미수집 확인됨
+□ [저장] → [업데이트 게시] 클릭 완료
+
+
+================================================================================
+📁 필요 파일 위치 (프로젝트 폴더 기준)
+================================================================================
+
+스크린샷 (5개):     assets/screenshots/
+아이콘 소스:         assets/icons/icon128-color.png, icon128-white.png, icon128.png
+언어 파일 참조:     _locales/{ko,ja,zh_CN,es,de,fr,pt_BR,vi,id,uk,hi,ru}/messages.json
+
+================================================================================
+완료! 이 파일만 있으면 대시보드에서 10분 안에 끝납니다.
+================================================================================

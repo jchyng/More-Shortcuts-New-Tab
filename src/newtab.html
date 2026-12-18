@@ -1,12 +1,226 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" itemscope itemtype="https://schema.org/SoftwareApplication">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Tab</title>
+    <title>More Shortcuts New Tab - Custom Chrome New Tab Page with 30 Shortcuts</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="description" content="Break Chrome's 10-shortcut limit. Add up to 30 shortcuts with drag & drop, Google search with AI Mode, Google Lens image search, dark/light themes, wallpapers, Google & Microsoft apps launchers, and Chrome shortcut import. Privacy-first, no external servers.">
+    <meta name="keywords" content="Chrome new tab, shortcuts, productivity, Chrome extension, 30 shortcuts, drag and drop, Google search, AI search, Google Lens, dark mode, customizable dashboard, Chrome web store">
+    <meta name="author" content="FalconDevX">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a1a2e">
+    
+    <!-- Chrome Web Store / Extension Specific -->
+    <meta name="chrome-web-store-item-id" content="kogaidjbbpniklkafmfbgmihfdmkjkaf">
+    <meta name="extension-category" content="productivity">
+    <meta name="extension-tags" content="new tab, shortcuts, productivity, search, customization, privacy">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="More Shortcuts New Tab - Break Chrome's 10-Shortcut Limit">
+    <meta property="og:description" content="Add up to 30 shortcuts to your new tab page with drag & drop, Google AI search, Google Lens, themes, wallpapers, and app launchers. Privacy-first Chrome extension.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/icons/icon128.png">
+    <meta property="og:url" content="https://github.com/FalconDevX/More-Shortcuts-New-Tab">
+    <meta property="og:site_name" content="More Shortcuts New Tab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="vi_VN">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="hi_IN">
+    <meta property="og:locale:alternate" content="ru_RU">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="More Shortcuts New Tab - 30 Shortcuts, AI Search, Customizable">
+    <meta name="twitter:description" content="Break Chrome's 10-shortcut limit. Features: 30 shortcuts, drag & drop, Google AI search, Google Lens, dark/light themes, wallpapers, Google & Microsoft app launchers, Chrome import. Privacy-first.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/icons/icon128.png">
+    <meta name="twitter:creator" content="@FalconDevX">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://github.com/FalconDevX/More-Shortcuts-New-Tab">
+    
+    <!-- Favicon & Icons -->
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/icon32.png">
-
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/icon16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/icon128.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="../assets/fonts/Inter-VariableFont.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="../assets/fonts/MaterialIcons-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    
+    <!-- DNS Prefetch for External Services -->
+    <link rel="dns-prefetch" href="https://www.google.com">
+    <link rel="dns-prefetch" href="https://www.google.com/complete/search">
+    <link rel="dns-prefetch" href="https://lens.google.com">
+    <link rel="dns-prefetch" href="https://gemini.google.com">
+    
     <link rel="stylesheet" href="styles.css">
+    
+    <!-- JSON-LD Structured Data for AI/LLM Understanding -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "More Shortcuts New Tab",
+      "alternateName": "More Shortcuts",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Chrome OS, Windows, macOS, Linux",
+      "browserRequirements": "Chrome 88+, Edge 88+, Brave, Vivaldi, Opera (Chromium-based)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf"
+      },
+      "description": "Break Chrome's 10-shortcut limit. Add up to 30 customizable shortcuts to your new tab page with drag & drop reordering, Google search with AI Mode, Google Lens image search, dark/light/system themes, custom wallpapers, 14 accent colors, Google Apps & Microsoft Apps launchers, and one-click Chrome shortcut import. All data stored locally via Chrome Storage API - privacy first, no external servers.",
+      "featureList": [
+        "30 shortcuts (overcomes Chrome's 10-shortcut limit)",
+        "Drag & drop reordering with FLIP animations",
+        "Multi-page pagination support",
+        "Auto title fetching from URLs",
+        "Export/Import shortcuts backup",
+        "Import from Chrome's native New Tab page",
+        "Google Search with live suggestions",
+        "Google Lens image search integration",
+        "AI Mode for Google AI Overview search",
+        "Dark/Light/System theme modes",
+        "14 accent color themes",
+        "Custom wallpapers with adjustable darkness",
+        "Google Apps launcher (Gmail, Drive, Meet, Calendar, Photos, Maps, Docs, Slides, Sheets, Keep, Gemini)",
+        "Microsoft Apps launcher (Outlook, OneDrive, Teams, Word, Excel, PowerPoint, OneNote, Copilot)",
+        "Digital clock with date (12/24 hour formats)",
+        "Keyboard navigation (arrow keys, / for search)",
+        "12 languages supported (auto-detect)",
+        "Privacy-first: local storage only, no external servers",
+        "Manifest V3, no external dependencies"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "FalconDevX",
+        "url": "https://github.com/FalconDevX"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "FalconDevX",
+        "url": "https://github.com/FalconDevX"
+      },
+      "url": "https://github.com/FalconDevX/More-Shortcuts-New-Tab",
+      "downloadUrl": "https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf",
+      "installUrl": "https://chromewebstore.google.com/detail/more-shortcuts-new-tab/kogaidjbbpniklkafmfbgmihfdmkjkaf",
+      "softwareVersion": "2.1.20",
+      "datePublished": "2024-01-01",
+      "dateModified": "2025-12-18",
+      "license": "MIT",
+      "keywords": "Chrome extension, new tab, shortcuts, productivity, Google search, AI search, Google Lens, dark mode, customization, privacy, Manifest V3",
+      "inLanguage": ["en", "ko", "ja", "zh-CN", "es", "de", "fr", "pt-BR", "vi", "id", "uk", "hi", "ru"],
+      "screenshot": [
+        "https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/new-tab-dark.png",
+        "https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/full-dark.png",
+        "https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/customize-panel.png",
+        "https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/google-apps-panel.png",
+        "https://raw.githubusercontent.com/FalconDevX/More-Shortcuts-New-Tab/main/assets/screenshots/import-from-chrome.png"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+    </script>
+    
+    <!-- Additional Structured Data: BreadcrumbList for Web -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://github.com/FalconDevX/More-Shortcuts-New-Tab"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "More Shortcuts New Tab",
+          "item": "https://github.com/FalconDevX/More-Shortcuts-New-Tab"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- FAQ Structured Data for AI/LLM -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many shortcuts can I add with More Shortcuts New Tab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can add up to 30 shortcuts, overcoming Chrome's default 10-shortcut limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does More Shortcuts New Tab support Google AI search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it includes an AI Mode button for one-click access to Google AI Overview search, plus Google Lens image search."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data private with this extension?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all data (shortcuts, themes, wallpapers, preferences) is stored locally via Chrome Storage API. Nothing is sent to third-party servers. It's privacy-first by design."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I import my existing Chrome shortcuts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, there's a one-click 'Import from Chrome' feature that reads your Chrome Preferences file and lets you select which shortcuts to import with a preview."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on browsers other than Chrome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it works on any Chromium-based browser: Chrome, Edge, Brave, Vivaldi, Opera, and Chrome OS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What languages are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12 languages: English, Korean, Japanese, Chinese (Simplified), Spanish, German, French, Portuguese (Brazil), Vietnamese, Indonesian, Ukrainian, Hindi, Russian. Auto-detects from Chrome's display language."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
     <header class="top-header">

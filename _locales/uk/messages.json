@@ -2,8 +2,11 @@
   "appName": {
     "message": "More Shortcuts New Tab"
   },
+  "appShortName": {
+    "message": "More Shortcuts"
+  },
   "appDesc": {
-    "message": "Подолайте обмеження Chrome у 10 ярликів. Додайте до 30 ярликів на настроювану сторінку нової вкладки зі зручним пошуком."
+    "message": "Подолайте обмеження Chrome у 10 ярликів. Додайте до 30 ярликів на настроювану сторінку нової вкладки зі зручним пошуком. Перетягування для сортування, пошук Google з режимом ШІ, пошук зображень Google Lens, світла/темна тема, шпалери, лаунчер Google та Microsoft Apps, імпорт ярликів з Chrome."
   },
   "searchPlaceholder": {
     "message": "Пошук у Google або введіть URL"

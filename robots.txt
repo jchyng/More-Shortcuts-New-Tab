@@ -1,0 +1,14 @@
+# Robots.txt for More Shortcuts New Tab
+# Allows all crawlers to index the project
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://github.com/FalconDevX/More-Shortcuts-New-Tab/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10
+
+# Host directive for canonical domain
+Host: https://github.com/FalconDevX/More-Shortcuts-New-Tab
