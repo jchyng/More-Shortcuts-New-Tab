@@ -233,6 +233,24 @@
             </div>
 
             <div class="customize-section">
+                <label for="clockColorSelect" data-i18n="clockColorLabel">Clock color</label>
+                <span class="customize-hint" data-i18n="clockColorHint">Choose a color preset for the clock and date</span>
+
+                <div class="theme-picker" id="clockColorPicker">
+                    <button id="clockColorSelect" class="theme-picker-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+                        <span id="clockColorSelectValue" data-i18n="clockColorDefault">Default (follow theme)</span>
+                        <span class="material-icons theme-picker-arrow">expand_more</span>
+                    </button>
+                    <div class="theme-picker-options" id="clockColorOptions" role="listbox" hidden>
+                        <button type="button" role="option" data-value="default" data-i18n="clockColorDefault">Default (follow theme)</button>
+                        <button type="button" role="option" data-value="white" data-i18n="clockColorWhite">White</button>
+                        <button type="button" role="option" data-value="black" data-i18n="clockColorBlack">Black</button>
+                        <button type="button" role="option" data-value="accent" data-i18n="clockColorAccent">Accent color</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="customize-section">
                 <label data-i18n="colorThemeLabel">Color theme</label>
                 <div class="color-theme-grid" id="colorThemeOptions" aria-label="Color theme">
                     <button type="button" class="color-theme-swatch neutral" data-theme-color="neutral" data-color="" title="Neutral" aria-label="Neutral"></button>

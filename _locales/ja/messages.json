@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "午前/午後の代わりに24時間形式で時刻を表示します"
   },
+  "clockColorLabel": {
+    "message": "時計の色"
+  },
+  "clockColorHint": {
+    "message": "時計と日付の色プリセットを選択します"
+  },
+  "clockColorDefault": {
+    "message": "デフォルト (テーマに従う)"
+  },
+  "clockColorWhite": {
+    "message": "白"
+  },
+  "clockColorBlack": {
+    "message": "黒"
+  },
+  "clockColorAccent": {
+    "message": "アクセントカラー"
+  },
   "colorThemeLabel": {
     "message": "カラーテーマ"
   },

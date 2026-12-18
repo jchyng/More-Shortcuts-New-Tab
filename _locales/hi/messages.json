@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "AM/PM के बजाय 24 घंटे के प्रारूप में समय दिखाएं"
   },
+  "clockColorLabel": {
+    "message": "घड़ी का रंग"
+  },
+  "clockColorHint": {
+    "message": "घड़ी और तारीख के लिए रंग प्रीसेट चुनें"
+  },
+  "clockColorDefault": {
+    "message": "डिफ़ॉल्ट (थीम अनुसार)"
+  },
+  "clockColorWhite": {
+    "message": "सफेद"
+  },
+  "clockColorBlack": {
+    "message": "काला"
+  },
+  "clockColorAccent": {
+    "message": "एकसेंट रंग"
+  },
   "colorThemeLabel": {
     "message": "रंग थीम"
   },

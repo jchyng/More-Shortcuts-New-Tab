@@ -291,6 +291,46 @@ body.has-wallpaper::before {
   opacity: 0.78;
 }
 
+/* Clock color presets */
+body.clock-color-default .clock-text,
+body.clock-color-default .date-text {
+  color: var(--page-text-main);
+}
+body.clock-color-default .date-text {
+  color: var(--date-text-color);
+}
+
+body.clock-color-white .clock-text,
+body.clock-color-white .date-text {
+  color: #ffffff;
+}
+
+body.clock-color-black .clock-text,
+body.clock-color-black .date-text {
+  color: #000000;
+}
+
+body.clock-color-accent .clock-text,
+body.clock-color-accent .date-text {
+  color: var(--page-accent);
+}
+
+/* Light theme adjustments for clock color presets */
+[data-theme="light"].clock-color-white .clock-text,
+[data-theme="light"].clock-color-white .date-text {
+  color: #ffffff;
+}
+
+[data-theme="light"].clock-color-black .clock-text,
+[data-theme="light"].clock-color-black .date-text {
+  color: #000000;
+}
+
+[data-theme="light"].clock-color-accent .clock-text,
+[data-theme="light"].clock-color-accent .date-text {
+  color: var(--page-accent);
+}
+
 /* --- Search bar --- */
 .search-bar {
   background: var(--search-bg);

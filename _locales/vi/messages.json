@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "Hiển thị thời gian ở định dạng 24 giờ thay vì AM/PM"
   },
+  "clockColorLabel": {
+    "message": "Màu đồng hồ"
+  },
+  "clockColorHint": {
+    "message": "Chọn preset màu cho đồng hồ và ngày"
+  },
+  "clockColorDefault": {
+    "message": "Mặc định (theo chủ đề)"
+  },
+  "clockColorWhite": {
+    "message": "Trắng"
+  },
+  "clockColorBlack": {
+    "message": "Đen"
+  },
+  "clockColorAccent": {
+    "message": "Màu nhấn"
+  },
   "colorThemeLabel": {
     "message": "Chủ đề màu sắc"
   },

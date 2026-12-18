@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "Affiche l'heure au format 24 heures au lieu de AM/PM"
   },
+  "clockColorLabel": {
+    "message": "Couleur de l'horloge"
+  },
+  "clockColorHint": {
+    "message": "Choisissez un préréglage de couleur pour l'horloge et la date"
+  },
+  "clockColorDefault": {
+    "message": "Défaut (suivre le thème)"
+  },
+  "clockColorWhite": {
+    "message": "Blanc"
+  },
+  "clockColorBlack": {
+    "message": "Noir"
+  },
+  "clockColorAccent": {
+    "message": "Couleur d'accent"
+  },
   "colorThemeLabel": {
     "message": "Thème de couleur"
   },

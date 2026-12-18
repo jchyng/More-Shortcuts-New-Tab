@@ -261,6 +261,55 @@ function initCustomize() {
     });
   }
 
+  // Clock color preset
+  const clockColorSelect = document.getElementById("clockColorSelect");
+  const clockColorPicker = document.getElementById("clockColorPicker");
+  const clockColorOptions = document.getElementById("clockColorOptions");
+  const clockColorSelectValue = document.getElementById("clockColorSelectValue");
+
+  if (clockColorSelect && clockColorOptions) {
+    const savedClockColor = getPrefSync("clockColor", "default");
+    applyClockColor(savedClockColor);
+
+    // Update displayed value
+    const savedOption = clockColorOptions.querySelector(`[data-value="${savedClockColor}"]`);
+    if (savedOption && clockColorSelectValue) {
+      clockColorSelectValue.textContent = savedOption.textContent;
+    }
+
+    // Toggle dropdown
+    clockColorSelect.addEventListener("click", () => {
+      const isOpen = !clockColorOptions.hidden;
+      clockColorOptions.hidden = isOpen;
+      clockColorSelect.setAttribute("aria-expanded", String(!isOpen));
+    });
+
+    // Select option
+    clockColorOptions.addEventListener("click", (event) => {
+      const option = event.target.closest("[data-value]");
+      if (!option) return;
+
+      const value = option.dataset.value;
+      setPref("clockColor", value);
+      applyClockColor(value);
+
+      if (clockColorSelectValue) {
+        clockColorSelectValue.textContent = option.textContent;
+      }
+
+      clockColorOptions.hidden = true;
+      clockColorSelect.setAttribute("aria-expanded", "false");
+    });
+
+    // Close on outside click
+    document.addEventListener("click", (event) => {
+      if (!clockColorPicker.contains(event.target)) {
+        clockColorOptions.hidden = true;
+        clockColorSelect.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
   // Use the stored value if the user has explicitly saved one; otherwise fall
   // back to a theme-aware default (black for light, neutral for dark).
   const storedColorTheme = localStorage.getItem("colorTheme");
@@ -526,6 +575,23 @@ function applyColorTheme(name, color) {
   });
 }
 
+function applyClockColor(preset) {
+  const clock = document.getElementById("digitalClock");
+  const date = document.getElementById("dateText");
+  if (!clock && !date) return;
+
+  // Remove any existing clock color classes
+  document.body.classList.remove(
+    "clock-color-default",
+    "clock-color-white",
+    "clock-color-black",
+    "clock-color-accent"
+  );
+
+  // Apply the selected preset via body class
+  document.body.classList.add(`clock-color-${preset}`);
+}
+
 // Re-applies a single preference after reconcilePrefs() pulls in a value
 // that changed on another device.
 function applyChangedPref(key, value) {
@@ -595,6 +661,19 @@ function applyChangedPref(key, value) {
     const toggle = document.getElementById("use24HourClock");
     if (toggle) toggle.checked = enabled;
     updateClock();
+    return;
+  }
+
+  if (key === "clockColor") {
+    const select = document.getElementById("clockColorSelect");
+    const options = document.getElementById("clockColorOptions");
+    const selectValue = document.getElementById("clockColorSelectValue");
+    if (select) select.value = value;
+    if (options && selectValue) {
+      const option = options.querySelector(`[data-value="${value}"]`);
+      if (option) selectValue.textContent = option.textContent;
+    }
+    applyClockColor(value);
     return;
   }
 

@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "오전/오후 대신 24시간 형식으로 시간을 표시합니다"
   },
+  "clockColorLabel": {
+    "message": "시계 색상"
+  },
+  "clockColorHint": {
+    "message": "시계와 날짜 텍스트의 색상 프리셋을 선택합니다"
+  },
+  "clockColorDefault": {
+    "message": "기본 (테마 따라감)"
+  },
+  "clockColorWhite": {
+    "message": "흰색"
+  },
+  "clockColorBlack": {
+    "message": "검정"
+  },
+  "clockColorAccent": {
+    "message": "강조색"
+  },
   "colorThemeLabel": {
     "message": "색상 테마"
   },

@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "以 24 小时格式显示时间而非上午/下午"
   },
+  "clockColorLabel": {
+    "message": "时钟颜色"
+  },
+  "clockColorHint": {
+    "message": "选择时钟和日期的颜色预设"
+  },
+  "clockColorDefault": {
+    "message": "默认 (跟随主题)"
+  },
+  "clockColorWhite": {
+    "message": "白色"
+  },
+  "clockColorBlack": {
+    "message": "黑色"
+  },
+  "clockColorAccent": {
+    "message": "强调色"
+  },
   "colorThemeLabel": {
     "message": "颜色主题"
   },

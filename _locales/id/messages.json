@@ -101,6 +101,24 @@
   "use24HourClockHint": {
     "message": "Tampilkan waktu dalam format 24 jam bukan AM/PM"
   },
+  "clockColorLabel": {
+    "message": "Warna jam"
+  },
+  "clockColorHint": {
+    "message": "Pilih preset warna untuk jam dan tanggal"
+  },
+  "clockColorDefault": {
+    "message": "Default (ikuti tema)"
+  },
+  "clockColorWhite": {
+    "message": "Putih"
+  },
+  "clockColorBlack": {
+    "message": "Hitam"
+  },
+  "clockColorAccent": {
+    "message": "Warna aksen"
+  },
   "colorThemeLabel": {
     "message": "Tema warna"
   },

@@ -28,6 +28,7 @@ const SYNCED_PREF_KEYS = [
   "microsoftApp_powerpointHidden",
   "microsoftApp_onenoteHidden",
   "microsoftApp_copilotHidden",
+  "clockColor",
 ];
 
 function getPrefSync(key, fallback) {
