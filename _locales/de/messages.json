@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Überwinden Sie das Limit von 10 Verknüpfungen in Chrome. Fügen Sie bis zu 30 Verknüpfungen auf einer anpassbaren Neuer-Tab-Seite hinzu. Mit Drag & Drop, Google-Suche mit KI-Modus, Google Lens Bildsuche, Hell/Dunkel-Themes, Hintergründen, Google & Microsoft Apps Launcher und Chrome-Verknüpfungsimport."
+    "message": "Chrome's 10-Shortcut-Limit brechen. 30 Shortcuts: Drag & Drop, KI-Suche, Google Lens, Themen, Hintergründe, Chrome-Import."
   },
   "searchPlaceholder": {
     "message": "Google durchsuchen oder URL eingeben"

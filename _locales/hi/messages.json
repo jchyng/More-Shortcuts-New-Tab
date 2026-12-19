@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Chrome की 10-शॉर्टकट सीमा से आगे बढ़ें। एक साफ़, अनुकूलन योग्य और खोजने योग्य डैशबोर्ड के साथ अपने नए टैब पेज में 30 तक शॉर्टकट जोड़ें। ड्रैग और ड्रॉप, Google खोज के साथ AI मोड, Google Lens इमेज खोज, डार्क/लाइट थीम, वॉलपेपर, Google और Microsoft ऐप्स लॉन्चर, और Chrome शॉर्टकट आयात शामिल हैं।"
+    "message": "Chrome की 10-शॉर्टकट सीमा तोड़ें। 30 शॉर्टकट जोड़ें: ड्रैग-ड्रॉप, AI खोज, Google Lens, थीम, वॉलपेपर, Chrome इम्पोर्ट।"
   },
   "searchPlaceholder": {
     "message": "Google पर खोजें या कोई URL डालें"

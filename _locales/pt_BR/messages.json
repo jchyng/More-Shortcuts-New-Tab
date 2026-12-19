@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Supere o limite de 10 atalhos do Chrome. Adicione até 30 atalhos em uma nova guia personalizável e organizada. Inclui arrastar e soltar, pesquisa do Google com modo IA, busca de imagens com Google Lens, temas claro/escuro, papéis de parede, lançador de apps do Google e Microsoft, e importação de atalhos do Chrome."
+    "message": "Quebre o limite de 10 atalhos do Chrome. Adicione 30: arrastar e soltar, IA, Google Lens, temas, papéis, importar Chrome."
   },
   "searchPlaceholder": {
     "message": "Pesquise no Google ou digite um URL"

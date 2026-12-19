@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Chromeの10個ショートカット制限を解除。最大30個のショートカットを追加できるシンプルでカスタマイズ可能な新しいタブ。ドラッグ＆ドロップ並び替え、Google検索・AIモード、Googleレンズ画像検索、ダーク/ライトテーマ、壁紙、Googleアプリ&Microsoftアプリランチャー、Chromeショートカットインポート機能付き。"
+    "message": "Chromeの10ショートカット制限を突破。30個まで追加可能：ドラッグ&ドロップ、AI検索、Google Lens、テーマ、壁紙、Chromeインポート。"
   },
   "searchPlaceholder": {
     "message": "Google で検索または URL を入力"

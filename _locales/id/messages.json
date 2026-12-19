@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Lewati batas 10 pintasan Chrome. Tambahkan hingga 30 pintasan ke tab baru yang bersih dan dapat disesuaikan. Termasuk seret & lepas untuk mengurutkan, penelusuran Google dengan mode AI, penelusuran gambar Google Lens, tema terang/gelap, wallpaper, peluncur aplikasi Google & Microsoft, dan impor pintasan Chrome."
+    "message": "Lakukan batas 10 pintasan Chrome. Tambah 30 pintasan: seret & lepas, pencarian AI, Google Lens, tema, wallpaper, impor Chrome."
   },
   "searchPlaceholder": {
     "message": "Telusuri Google atau ketik URL"

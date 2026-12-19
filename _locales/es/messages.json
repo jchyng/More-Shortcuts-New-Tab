@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Supera el límite de 10 accesos directos de Chrome. Agrega hasta 30 accesos directos en una nueva pestaña personalizable. Incluye arrastrar y soltar para reordenar, búsqueda de Google con modo IA, búsqueda de imágenes con Google Lens, temas claro/oscuro, fondos de pantalla, lanzador de apps de Google y Microsoft, e importación de accesos de Chrome."
+    "message": "Rompe el límite de 10 accesos Chrome. Añade 30: arrastrar y soltar, IA, Google Lens, temas, fondos, importar Chrome."
   },
   "searchPlaceholder": {
     "message": "Buscar en Google o escribir una URL"

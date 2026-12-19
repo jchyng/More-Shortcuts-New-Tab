@@ -1,4 +1,4 @@
-﻿{
+{
   "appName": {
     "message": "More Shortcuts New Tab"
   },
@@ -6,7 +6,7 @@
     "message": "More Shortcuts"
   },
   "appDesc": {
-    "message": "Dépassez la limite de 10 raccourcis de Chrome. Ajoutez jusqu'à 30 raccourcis sur votre nouvel onglet personnalisé. Inclut glisser-déposer, recherche Google avec mode IA, recherche d'images Google Lens, thèmes clair/sombre, fonds d'écran, lanceur d'apps Google et Microsoft, et importation des raccourcis Chrome."
+    "message": "Dépassez la limite de 10 raccourcis Chrome. Ajoutez 30 raccourcis: glisser-déposer, IA, Google Lens, thèmes, fonds, import Chrome."
   },
   "searchPlaceholder": {
     "message": "Rechercher sur Google ou saisir une URL"
